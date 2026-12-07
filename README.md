@@ -36,7 +36,7 @@ file (a generated 52 MB log with 500,000 records clustered in about 40 seconds, 
 ## Install
 
 ```
-/plugin marketplace add vivekbhange-hub/log-detective-skill
+/plugin marketplace add vivekbhange/log-detective-skill
 /plugin install log-detective-skill@log-detective-skill
 ```
 

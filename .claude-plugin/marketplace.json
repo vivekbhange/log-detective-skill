@@ -9,7 +9,7 @@
       "description": "Five skills and two agents that cluster failure signatures from large logs, group stack traces by root cause, merge logs from several services into one timeline, diff logs across a deploy and draft a cited blameless post-mortem.",
       "source": "./",
       "category": "development",
-      "homepage": "https://github.com/vivekbhange-hub/log-detective-skill"
+      "homepage": "https://github.com/vivekbhange/log-detective-skill"
     }
   ]
 }
