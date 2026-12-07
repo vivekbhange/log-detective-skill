@@ -191,7 +191,7 @@ for an employer or client, logs you have been given permission to examine.
   finds a step, not a slow drift, and needs a baseline of several quiet buckets.
 - **Frames from containers keep deploy paths** (`/app/src/...`). Map them to your checkout by
   suffix; the skill does this, the script does not.
-- **Platforms:** Python 3.9 or newer. The CI workflow runs the tests on Linux, Windows and macOS with Python 3.9, 3.12 and 3.13.
+- **Platforms:** Python 3.9 or newer. The CI workflow runs the tests on Linux and Windows with Python 3.9, 3.12 and 3.13, and on macOS with Python 3.13.
 
 ## Contributing
 
